@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Christmas 2026: Budapest, Vienna, Prague</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#faf6ee;color:#2b2b2b;line-height:1.5;font-size:17px}
+#lock{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#1f3347}
+#lock .box{background:#faf6ee;border-radius:14px;padding:32px 24px;max-width:340px;width:100%;text-align:center}
+#lock h1{font-size:22px;margin-bottom:6px;color:#1f3347}
+#lock p{font-size:15px;color:#666;margin-bottom:18px}
+#lock input{width:100%;padding:13px;font-size:17px;border:1px solid #bbb;border-radius:8px;margin-bottom:12px;font-family:inherit}
+#lock button{width:100%;padding:13px;font-size:17px;border:0;border-radius:8px;background:#b0392e;color:#fff;font-family:inherit}
+#err{color:#b0392e;font-size:14px;min-height:20px;margin-top:8px}
+#page{display:none;max-width:720px;margin:0 auto;padding:0 0 60px}
+header{background:#1f3347;color:#fff;padding:26px 20px 22px}
+header h1{font-size:24px;line-height:1.2}
+header p{font-size:15px;opacity:.85;margin-top:6px}
+.legend{padding:12px 20px;font-size:13px;color:#555;display:flex;flex-wrap:wrap;gap:8px 14px;border-bottom:1px solid #e6dfd0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.city{padding:18px 20px 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#b0392e;font-weight:bold}
+.day{margin:8px 14px;background:#fff;border-radius:12px;border:1px solid #e6dfd0;overflow:hidden}
+.dh{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dh b{font-size:17px;display:block}
+.dh span.sub{font-size:13px;color:#777}
+.chev{transition:transform .2s;color:#b0392e;font-size:18px}
+.chev.open{transform:rotate(90deg)}
+.db{display:none;padding:0 16px 8px;border-top:1px solid #f0eadc}
+.db.open{display:block}
+.it{padding:12px 0;border-bottom:1px solid #f3eee2}
+.it:last-child{border-bottom:0}
+.t{font-size:13px;font-weight:bold;color:#1f3347}
+.p{font-size:16px;margin-top:2px}
+.ref{margin-top:6px;font-size:14px;color:#444}
+.badge{display:inline-block;font-family:Menlo,Consolas,monospace;font-size:13px;padding:3px 8px;border-radius:6px;margin:2px 4px 2px 0;word-break:break-all}
+.v{background:#dde9f7;color:#1c4a85}
+.g{background:#dff1e1;color:#1d6a2b}
+.o{background:#f1e8d6;color:#6b5320}
+.r{background:#f7dcd8;color:#8d2a20}
+a.pdf{display:inline-block;margin:4px 6px 2px 0;padding:6px 11px;background:#1f3347;color:#fff;border-radius:7px;font-size:14px;text-decoration:none}
+a.pdf.sm{background:#e8eef4;color:#1f3347}
+.note{font-size:14px;color:#8d2a20;margin-top:4px}
+.tips{margin:18px 14px;background:#fff;border:1px solid #e6dfd0;border-radius:12px;padding:6px 16px}
+.tips h2{font-size:18px;margin:12px 0 4px}
+.tips p{font-size:15px;padding:8px 0;border-bottom:1px solid #f3eee2}
+.tips p:last-child{border-bottom:0}
+</style>
+</head>
+<body>
+<div id="lock">
+  <div class="box">
+    <h1>Christmas 2026</h1>
+    <p>Budapest, Vienna, Prague</p>
+    <input id="pw" type="password" placeholder="Password" autocomplete="off" autocapitalize="off">
+    <button onclick="unlock()">Open itinerary</button>
+    <div id="err"></div>
+  </div>
+</div>
+
+<div id="page">
+  <header>
+    <h1>Christmas 2026: Budapest, Vienna, Prague</h1>
+    <p>Kim and Harper &middot; Dec 21 to Dec 31, 2026</p>
+  </header>
+  <div class="legend">
+    <span><span class="dot" style="background:#1c4a85"></span>Viator</span>
+    <span><span class="dot" style="background:#1d6a2b"></span>GetYourGuide</span>
+    <span><span class="dot" style="background:#6b5320"></span>Other booking</span>
+    <span><span class="dot" style="background:#8d2a20"></span>Hotel / train / flight</span>
+  </div>
+  <div id="days"></div>
+  <div class="tips">
+    <h2>Before you go</h2>
+    <p><b>Dietary.</b> Flag gluten-free and dairy-free at every meal. Market stalls and Viennese pastry are mostly wheat and dairy, so ask first.</p>
+    <p><b>Trains.</b> Use the station names Budapest-Keleti, Wien Hbf and Praha hl.n. Luggage travels free on OBB. Keep passports, wallet and phone on you; border checks are possible.</p>
+    <p><b>Paying by card.</b> Choose euros or the local currency, never US dollars, when a terminal offers a choice. The dollar option adds a markup of about 4.5%.</p>
+    <p><b>Apps and documents.</b> Download Bolt (Budapest, Prague) and Wiener Linien (Vienna). Bring Harper's student ID for reduced rates. Use Bolt in Prague, not street taxis.</p>
+    <p><b>Closed days.</b> Vienna shops are closed Dec 25, 26 and 27.</p>
+  </div>
+</div>
+
+<script>
+var PASSWORD = "Christmas2026";
+
+function unlock(){
+  var v = document.getElementById("pw").value;
+  if (v === PASSWORD) {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("page").style.display = "block";
+    try { sessionStorage.setItem("xmas26", "1"); } catch(e) {}
+    window.scrollTo(0,0);
+  } else {
+    document.getElementById("err").textContent = "That password is not right. Try again.";
+  }
+}
+document.getElementById("pw").addEventListener("keydown", function(e){ if (e.key === "Enter") unlock(); });
+try { if (sessionStorage.getItem("xmas26") === "1") { document.getElementById("lock").style.display = "none"; document.getElementById("page").style.display = "block"; } } catch(e) {}
+
+/* kind: v = Viator, g = GetYourGuide, o = other, r = hotel/train/flight
+   pdf: filename inside the tickets folder (tickets/<file>) */
+var DAYS = [
+ {city:"Budapest", id:"d21", title:"Mon Dec 21: depart", sub:"Evening flight from DTW", items:[
+  {t:"4:10pm", p:"Depart DTW, Delta DL0132 to Amsterdam, then DL9343 (operated by KLM, leaves AMS 9:30am) to Budapest, landing 11:30am Dec 22", refs:[{k:"r", x:"Delta GBCRIQ"},{k:"r", x:"eTickets 0062451193187 (Kim), 0062451193189 (Harper)"}], pdf:[["Flight to Budapest","flight-out.pdf"]]}
+ ]},
+ {city:"", id:"d22", title:"Tue Dec 22: arrive, baths", sub:"Hotel: voco Budapest D8", items:[
+  {t:"11:30am", p:"Land at BUD", refs:[{k:"r", x:"DL9343, Delta GBCRIQ"}]},
+  {t:"12:45pm", p:"Driver at the arrivals hall with a name sign, to the hotel", refs:[{k:"g", x:"GYG2Q9AXK7R3"},{k:"o", x:"PIN qZ9jAXkk"}], pdf:[["Airport transfer","bud-transfer.pdf"]]},
+  {t:"Hotel", p:"voco Budapest D8 (IHG), Dec 22 to 24", refs:[{k:"r", x:"#86474258"}], pdf:[["Hotel confirmation","hotel-voco.pdf"]]},
+  {t:"Afternoon", p:"Szechenyi Baths \"Flavours of Joy\" (valid this day only)", refs:[{k:"o", x:"EN260105233"},{k:"o", x:"VOU_4C893CEAD3C7"},{k:"o", x:"VOU_830670CC41EE"}], pdf:[["Baths tickets","szechenyi.pdf"]]},
+  {t:"Evening", p:"Sit-down dinner, then Vorosmarty Christmas Market for dessert and a stroll", refs:[{k:"o", x:"Restaurant still to pick"}]}
+ ]},
+ {city:"", id:"d23", title:"Wed Dec 23: Castle Hill and dinner cruise", sub:"Funicular, light show, Legenda at 7:00", items:[
+  {t:"10:00", p:"Museum of Illusions, Bajcsy-Zsilinszky ut 3 (optional; walk up)"},
+  {t:"11:15", p:"Vorosmarty market and lunch"},
+  {t:"12:30", p:"Vaci utca shopping (Harper)"},
+  {t:"2:15pm", p:"Walk to the Chain Bridge and cross"},
+  {t:"2:45pm", p:"Funicular up; Castle Hill view and Fisherman's Bastion, about 1 hour (sunset about 4:00)", refs:[{k:"o", x:"Two adult returns, about 5,000 to 5,500 HUF each; buy at the station"}]},
+  {t:"4:00pm", p:"Funicular down; walk back over the Chain Bridge at dusk"},
+  {t:"4:30pm", p:"Bolt to the hotel to change; leave by 5:05"},
+  {t:"5:30pm", p:"Basilica light show and market; skip the Basilica interior"},
+  {t:"6:05pm", p:"Walk to the dock, about 15 minutes"},
+  {t:"7:00pm", p:"Legenda dinner cruise (board by 6:30), dock at Jane Haining rkp. 7 near Elizabeth Bridge, smart casual", refs:[{k:"v", x:"1445119133"},{k:"o", x:"Operator 16485-324029"}], pdf:[["Cruise voucher","legenda.pdf"]]}
+ ]},
+ {city:"", id:"d24a", title:"Thu Dec 24: cooking class, train to Vienna", sub:"Foodapest class at 10:00, train 17:30", items:[
+  {t:"10:00am", p:"Cooking class at the Central Market Hall (main entrance opposite Burger King, look for the red Foodapest bag)", refs:[{k:"v", x:"1429974339"},{k:"o", x:"VIA-98957151"}], pdf:[["Class voucher","foodapest.pdf"]]},
+  {t:"After class", p:"Pack and a last market browse. Vorosmarty closes at 2pm and the Basilica market at about 3pm"},
+  {t:"About 4:30pm", p:"Bolt to Budapest-Keleti"},
+  {t:"17:30", p:"Train RJX 264 to Wien Hbf, arriving 20:20", refs:[{k:"r", x:"OBB Semi-Flex, 44.80 EUR for two, seats included"}], pdf:[["Train tickets","train-dec24.pdf"]]}
+ ]},
+ {city:"Vienna", id:"d24b", title:"Thu Dec 24 (evening): arrival", sub:"Hotel: Crowne Plaza Vienna", items:[
+  {t:"20:20", p:"Arrive Wien Hbf, taxi to the Crowne Plaza"},
+  {t:"Hotel", p:"Crowne Plaza Vienna (IHG), Dec 24 to 27", refs:[{k:"r", x:"#29321222"}], pdf:[["Hotel confirmation","hotel-crowne.pdf"]]},
+  {t:"9:30pm", p:"RIKE Bar-Restaurant dinner, Margaretengurtel 142 (in the Crowne Plaza building)", refs:[{k:"o", x:"Confirmed for 2 via Fork; no number, confirmation is in your email"}], pdf:[["Reservation","rike.pdf"]]}
+ ]},
+ {city:"", id:"d25", title:"Fri Dec 25: Schonbrunn and the Rathaus market", sub:"Grand Tour 12:30, skating, Hard Rock 7:45", items:[
+  {t:"Morning", p:"Slow start; about 10:15 U4 to Schonbrunn (Wiener Linien app)"},
+  {t:"11:00", p:"Schonbrunn Christmas market"},
+  {t:"12:30", p:"Grand Tour of the palace", refs:[{k:"o", x:"2 tickets, 72.00 EUR"}], pdf:[["Palace tickets","schonbrunn.pdf"]]},
+  {t:"About 2:00pm", p:"Lunch at Cafe Residenz or Schlosscafe (walk-in; flag gluten-free and dairy-free)"},
+  {t:"About 3:15pm", p:"U4 and U2 to Rathaus; Rathausplatz Christkindlmarkt"},
+  {t:"About 4:45pm", p:"Ice skating, Rathausplatz. Bring the confirmation and about 50 EUR (or ID) for the skate deposit", refs:[{k:"o", x:"2 people, 34.90 EUR"}], pdf:[["Skating tickets","skating.pdf"]]},
+  {t:"7:45pm", p:"Dinner at Hard Rock Cafe, Rotenturmstrasse 25 (pay at the restaurant; mention gluten-free and dairy-free)", refs:[{k:"o", x:"Reserved for 2 at 7:45pm; no number, 20 minute grace period"}], pdf:[["Reservation","hardrock.pdf"]]}
+ ]},
+ {city:"", id:"d26", title:"Sat Dec 26: Neue Hofburg, Mozarthaus, Prater", sub:"Public transit runs the Sunday schedule", items:[
+  {t:"9:45am", p:"Leave the hotel for the Neue Hofburg"},
+  {t:"10:30am", p:"Neue Hofburg Collection of Historic Musical Instruments, Heldenplatz", refs:[{k:"o", x:"1 full-price ticket, 16 EUR (Harper free under 19)"},{k:"o", x:"Invoice WST26/179752, paid 18.00 EUR with a 2.00 EUR round-up"}], pdf:[["Museum ticket","neue-hofburg.pdf"]]},
+  {t:"About 12:30pm", p:"Mozarthaus", refs:[{k:"o", x:"Open-dated ticket, 20.50 EUR"}], pdf:[["Mozarthaus ticket","mozarthaus.pdf"]]},
+  {t:"Midday", p:"Lunch near Stephansplatz (walk-in; flag gluten-free and dairy-free)"},
+  {t:"About 3:15pm", p:"U1 to Praterstern; Madame Tussauds (open 10:00 to 18:00, last entry 17:00)", refs:[{k:"o", x:"Tussauds + Riesenrad combo, 2 tickets, 65.60 EUR, no time slot"}], pdf:[["Combo tickets","tussauds-riesenrad.pdf"]]},
+  {t:"About 4:30pm", p:"Riesenrad after dusk, then the Prater winter market. No rides", refs:[{k:"o", x:"Included in the combo"}]},
+  {t:"About 5:00 to 5:30pm", p:"Dinner at the Rollercoaster Restaurant, Prater (walk-in only; backup Luftburg Kolarik)"}
+ ]},
+ {city:"", id:"d27a", title:"Sun Dec 27: Haus der Musik, train to Prague", sub:"Train 15:10", items:[
+  {t:"Morning", p:"Check out; leave bags with the hotel or at the Haus der Musik cloakroom (ask about suitcases)"},
+  {t:"10:00", p:"Haus der Musik", refs:[{k:"o", x:"2 tickets, 34.00 EUR"}], pdf:[["Museum tickets","haus-der-musik.pdf"]]},
+  {t:"About 1:45pm", p:"Taxi to Wien Hbf"},
+  {t:"15:10", p:"Train RJX 56 to Praha hl.n., arriving 19:23", refs:[{k:"r", x:"OBB Semi-Flex, 103.00 EUR for two; coach 369, seats 21 and 23"}], pdf:[["Train tickets","train-dec27.pdf"]]}
+ ]},
+ {city:"Prague", id:"d27b", title:"Sun Dec 27 (evening): arrival", sub:"Hotel: Grand Majestic Prague", items:[
+  {t:"19:23", p:"Arrive Praha hl.n.; Bolt to the hotel and check in"},
+  {t:"Hotel", p:"Grand Majestic Hotel Prague, Dec 27 to 31 (booked direct)", refs:[{k:"r", x:"Reservation 202611102193690"},{k:"o", x:"1,192.50 EUR, breakfast included"}], pdf:[["Hotel confirmation","hotel-grand-majestic.pdf"]]},
+  {t:"9:00pm", p:"Dinner at Gambero Rosso, Jakubska 744/4, Stare Mesto (Italian seafood; flag gluten-free and dairy-free)", refs:[{k:"o", x:"Reserved for 2 at 9:00pm; no number, 15 minute grace period"}], pdf:[["Reservation","gambero-rosso.pdf"]]}
+ ]},
+ {city:"", id:"d28", title:"Mon Dec 28: Castle, Josefov, Palladium", sub:"Castle tour 9:00", items:[
+  {t:"9:00", p:"Small-group Castle tour: St. Vitus, Old Royal Palace, St. George's, Golden Lane. Meet at the Schwarzenberg Palace, Hradcanske nam. 2, by 8:45 (leave the hotel about 8:15 by Bolt). Ends at Golden Lane. Buildings close at 4:00", refs:[{k:"v", x:"1469474647"},{k:"o", x:"$110 for two"}], pdf:[["Tour voucher","castle-tour.pdf"]]},
+  {t:"About 12:00", p:"Lunch (walk-in; flag gluten-free and dairy-free)"},
+  {t:"About 1:30pm", p:"Josefov Jewish Quarter, 2 to 3 hours; closing starts at 4:20pm (ticket valid Dec 28 to 31)", refs:[{k:"o", x:"Order 17449022, 800 CZK for two; valid three consecutive opening days"}], pdf:[["Museum tickets","josefov.pdf"]]},
+  {t:"Evening", p:"Palladium Mall (Harper); retail stores open 9:00am to 9:00pm"}
+ ]},
+ {city:"", id:"d29", title:"Tue Dec 29: markets, Ice Pub", sub:"Ice Pub at 2:30pm", items:[
+  {t:"Flexible", p:"Church of Saints Cyril and Methodius (Operation Anthropoid crypt); check hours"},
+  {t:"Flexible", p:"Kafka's rotating head at Quadrio, a quick photo stop near Wenceslas Square"},
+  {t:"Flexible", p:"Wenceslas Square market and rink"},
+  {t:"2:30pm", p:"Ice Pub Prague", refs:[{k:"g", x:"GYGZGZN6GHXQ"},{k:"o", x:"PIN dE4PRyN3"},{k:"o", x:"2 tickets, $27.58"}], pdf:[["Ice Pub tickets","ice-pub.pdf"]]},
+  {t:"Dusk", p:"Old Town Square market"}
+ ]},
+ {city:"", id:"d30", title:"Wed Dec 30: Charles Bridge, Vysehrad, concert", sub:"Smetana Hall concert in the evening", items:[
+  {t:"Dawn", p:"Charles Bridge"},
+  {t:"Morning", p:"Breakfast at Kavarna Obecni dum (walk-in; flag gluten-free and dairy-free)"},
+  {t:"Midday", p:"Dancing House on the riverside route (quick photo stop), then Vysehrad Cemetery (Dvorak and Smetana graves)"},
+  {t:"Evening", p:"Concert at Smetana Hall, Dvorak Symphony No. 9, VIP rows 5 to 12. Check the start time on your ticket; the hall is a 5-minute walk from the hotel", refs:[{k:"o", x:"Order 11543501: VIP, row 10 seat 13"},{k:"o", x:"Order 11543502: VIP Senior/Student, row 10 seat 14"},{k:"o", x:"Doors open 15 min before 20:00"}], pdf:[["Concert tickets","smetana-hall.pdf"]]}
+ ]},
+ {city:"", id:"d31", title:"Thu Dec 31: fly home", sub:"Transfer 8:00am, flight 11:35am", items:[
+  {t:"8:00am", p:"Transfer from the Grand Majestic to PRG", refs:[{k:"g", x:"GYGG45KYV4WG"},{k:"o", x:"PIN cJS@LGLN"}], pdf:[["Airport transfer","prg-transfer.pdf"]]},
+  {t:"11:35am", p:"Depart PRG, Delta DL9690 (operated by KLM) to Amsterdam, 1h40 layover, then DL0137 at 2:55pm; lands DTW 5:54pm", refs:[{k:"r", x:"Delta GBCRIQ"}], pdf:[["Flight home","flight-home.pdf"]]}
+ ]}
+];
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+var html = "";
+DAYS.forEach(function(d){
+  if (d.city) html += '<div class="city">' + esc(d.city) + '</div>';
+  html += '<div class="day"><div class="dh" onclick="toggleDay(\'' + d.id + '\')"><div><b>' + esc(d.title) + '</b><span class="sub">' + esc(d.sub) + '</span></div><span class="chev" id="c-' + d.id + '">&#9656;</span></div><div class="db" id="' + d.id + '">';
+  d.items.forEach(function(it){
+    html += '<div class="it"><div class="t">' + esc(it.t) + '</div><div class="p">' + esc(it.p) + '</div>';
+    if ((it.refs && it.refs.length) || (it.pdf && it.pdf.length)) {
+      html += '<div class="ref">';
+      (it.refs || []).forEach(function(r){ html += '<span class="badge ' + r.k + '">' + esc(r.x) + '</span>'; });
+      (it.pdf || []).forEach(function(f){ html += '<br><a class="pdf" href="tickets/' + f[1] + '">' + esc(f[0]) + ' (PDF)</a>'; });
+      html += '</div>';
+    }
+    html += '</div>';
+  });
+  html += '</div></div>';
+});
+document.getElementById("days").innerHTML = html;
+
+function toggleDay(id){
+  var b = document.getElementById(id), c = document.getElementById("c-" + id);
+  var open = b.classList.contains("open");
+  b.classList.toggle("open", !open);
+  c.classList.toggle("open", !open);
+}
+</script>
+</body>
+</html>
