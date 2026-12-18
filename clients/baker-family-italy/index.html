@@ -132,8 +132,9 @@
     border-left:4px solid var(--sage);
   }
   .hotel-card .pick-badge{
-    position:absolute;
-    top:14px; right:14px;
+    position:static;
+    display:inline-block;
+    margin-bottom:10px;
     font-size:9.5px;
     letter-spacing:.05em;
     text-transform:uppercase;
@@ -147,7 +148,7 @@
     font-weight:500;
     font-size:16px;
     margin:0 0 6px;
-    padding-right:70px;
+    padding-right:0;
   }
   .hotel-card .price{
     font-family:'Fraunces', serif;
@@ -215,7 +216,7 @@
     text-underline-offset:3px;
     text-decoration-color:rgba(200,155,60,.9);
   }
-  a.lnk::after{content:" \2197"; font-size:.85em; text-decoration:none; display:inline-block;}
+  a.lnk::after{content:"\00a0\2197"; font-size:.85em; text-decoration:none; display:inline-block; white-space:nowrap;}
   a.lnk:hover{color:#A8482E; text-decoration-color:#A8482E;}
   .remaining-box{
     margin-top:16px;
@@ -318,12 +319,20 @@
 
   <div class="trip-meta">
     <div><strong>9 Nights</strong>June 2 – June 11</div>
-    <div><strong>3 Travelers</strong>+ possible adult kids joining later</div>
+    <div><strong>3 Travelers</strong>2 adults + 1 teen</div>
     <div><strong>NAP–FCO</strong>Delta Basic Economy, into Naples / out of Rome</div>
   </div>
 
-  <div class="note-box" style="margin-top:0;">
-    <strong>A note from Kim:</strong> I'm still working through the Florence and Rome portions of the trip, but I'd love for you to start looking at the Sorrento portion (June 2–6) now. Take a look at the plan, the tours, and the on-your-own day, and tell me what feels right and what you'd change. Florence and Rome will follow shortly.
+  <div class="note-box" style="margin:16px 0 10px; border-left-color:var(--rust);">
+    <strong>Please note:</strong> all prices on this page are estimates and are subject to change until booked. Some totals also depend on whether 3 or 4 people are traveling together for a given transfer or tour.
+  </div>
+
+  <div class="note-box" style="margin:0 0 10px;">
+    <strong>Want to look around yourself?</strong> For any stop on this trip, feel free to browse tours on <a href="https://www.viator.com/?pid=P00003990&amp;uid=U00821308&amp;mcid=58086&amp;currency=USD" target="_blank" class="lnk">Viator</a>, GetYourGuide or any site you like, and send me anything that catches your eye. I will check it against your schedule and compare it with what is on this page.
+  </div>
+
+  <div class="note-box" style="margin:0 0 10px;">
+    <strong>A note from Kim:</strong> The Sorrento portion (June 2–6) is the most set, and I've now sketched out Florence and Rome too, with a few choices for you to weigh in on at the bottom of the page. Take a look at the plan, the tours, and the on-your-own day, and tell me what feels right and what you'd change.
   </div>
 
   <h2 class="section">Day-by-Day Itinerary</h2>
@@ -331,11 +340,11 @@
     <tr><th>Date</th><th>City</th><th>Plan</th></tr>
     <tr class="city-sorrento">
       <td class="date">Jun 2</td><td class="city">Sorrento</td>
-      <td>Land Naples 7:05am. Private car to Sorrento with an <strong>optional stop at Pompeii</strong> on the way, so you can see the ruins while you are already in the area and drop bags at the hotel afterward. A guided tour of Pompeii can be added (pricing coming). Easy evening after the overnight flight: dinner and a stroll to Piazza Tasso.</td>
+      <td>Land Naples 7:05am. After bags and passport control, your driver meets you at about <strong>8:15am</strong>. Private car to Sorrento with an <strong>optional stop at Pompeii</strong> on the way, so you can see the ruins while you are already in the area, then continue to Sorrento and drop bags at the hotel. You have decided to explore Pompeii on your own, without a guide. The transfer does not include entry, so we will book timed Pompeii entrance tickets for your group (pricing coming). <em>Optional:</em> the 3:30pm farm and food experience (olive oil, limoncello, wine tasting, transfer included) is also available on this day if you would like a gentle first afternoon. See June 5 for the other date. Easy evening after the overnight flight: dinner and a stroll to Piazza Tasso.</td>
     </tr>
     <tr class="city-sorrento">
       <td class="date">Jun 3</td><td class="city">Sorrento</td>
-      <td><strong>Capri.</strong> You are booking this one yourselves with your points. Ferry from Sorrento is about 25–30 minutes, so an earlier boat gives you the quietest hours on the island.</td>
+      <td><strong>Capri.</strong> You are booking this one yourselves with your points. Ferry from Sorrento is about 25–30 minutes, so an earlier boat gives you the quietest hours on the island. If you book the small-group boat tour, the boat is your transportation both ways. See the Capri ideas below.</td>
     </tr>
     <tr class="city-sorrento">
       <td class="date">Jun 4</td><td class="city">Sorrento</td>
@@ -343,27 +352,27 @@
     </tr>
     <tr class="city-sorrento">
       <td class="date">Jun 5</td><td class="city">Sorrento</td>
-      <td><strong>Path of the Gods</strong>, a guided hike with transfer from Sorrento, then a free afternoon in Sorrento. Ideas: old town and Via San Cesareo, a lemon granita stop, Marina Grande, the Villa Comunale gardens at sunset. <em>Optional swap:</em> a farm and food experience at La Masseria (olive oil, limoncello, wine tasting) instead.</td>
+      <td><strong>Path of the Gods</strong>, a guided hike with transfer from Sorrento, then a free afternoon in Sorrento. Ideas: old town and Via San Cesareo, a lemon granita stop, Marina Grande, the Villa Comunale gardens at sunset. <em>Optional:</em> a 3:30pm farm and food experience (olive oil, limoncello, wine tasting, transfer included) <strong>in place of the free afternoon</strong>. It can also be done on June 2.</td>
     </tr>
     <tr class="city-florence">
       <td class="date">Jun 6</td><td class="city">Travel Day</td>
-      <td>Sorrento → Naples → Florence (~4–4.5 hrs total). Arrive early-mid afternoon. See "Hotel to Train" below for options. Evening: passeggiata &amp; aperitivo in Santo Spirito, or sunset at Piazzale Michelangelo.</td>
+      <td>Sorrento → Naples → Florence (~4–4.5 hrs total). Suggested train: about 10:30am from Naples, arriving around 1:30pm. See "Getting Between Cities" below for options. Evening: gelato, Ponte Vecchio, Piazza della Signoria, and dinner. Optional sunset at Piazzale Michelangelo.</td>
     </tr>
     <tr class="city-florence">
       <td class="date">Jun 7</td><td class="city">Florence</td>
-      <td>Montecatini Terme day trip: thermal baths and the funicular up to Montecatini Alto. (Florence's big museums are closed Mondays, so this is the day to be out of the city.)</td>
+      <td><strong>Tuscany day trip.</strong> Florence's big museums are closed Mondays, so this is the day to be out of the city. Choose between Siena, San Gimignano and Chianti with a winery lunch, or the relaxed Montecatini Terme day (thermal baths and funicular). See "Florence &amp; Rome: Your Curated Days" below.</td>
     </tr>
     <tr class="city-florence">
       <td class="date">Jun 8</td><td class="city">Florence</td>
-      <td>Duomo, Ponte Vecchio, Uffizi Gallery (guided) and Accademia Gallery (guided)</td>
+      <td>Early guided <strong>Accademia</strong> (David), lunch at the market, guided <strong>Uffizi</strong> in the afternoon. Evening free in the Oltrarno, with sunset at Piazzale Michelangelo.</td>
     </tr>
     <tr class="city-rome">
       <td class="date">Jun 9</td><td class="city">Travel Day</td>
-      <td>Florence → Rome (~1.5–2 hrs by high-speed train). Evening free: Trevi Fountain &amp; Pantheon walk.</td>
+      <td>Optional early <strong>Duomo dome climb</strong>, then a train to Rome at about 11:30am (10:00am if you skip the climb), ~1.5 hrs. Drop bags at the hotel, lunch, then a late-afternoon guided <strong>Colosseum, Palatine Hill &amp; Roman Forum</strong>. Evening: aperitivo and dinner in Trastevere.</td>
     </tr>
     <tr class="city-rome">
       <td class="date">Jun 10</td><td class="city">Rome</td>
-      <td>Colosseum, Palatine Hill &amp; Roman Forum (guided), Vatican Museums &amp; Sistine Chapel (skip-the-line)</td>
+      <td>Early <strong>Vatican Museums &amp; Sistine Chapel</strong>, then St. Peter's Basilica. Lunch in Prati. Afternoon or evening: a private <strong>golf cart tour</strong> with LivTours past the Trevi Fountain, Piazza Navona, the Pantheon, and the view from Janiculum Hill. Farewell dinner. <em>Optional swap:</em> a timed, guided Galleria Borghese visit instead of the golf cart tour.</td>
     </tr>
     <tr class="city-rome">
       <td class="date">Jun 11</td><td class="city">Departure</td>
@@ -377,21 +386,24 @@
     <div class="hotel-card lead">
       <span class="pick-badge">Sorrento · Jun 2–6</span>
       <h4><a href="https://www.hotellafavorita.com/en/" target="_blank" class="lnk">Grand Hotel la Favorita</a></h4>
-      <div class="price">$3,252.82 <span>total, 4 nights</span></div>
-      <p>5-star, 4–6 min walk to Piazza Tasso. Rooftop pool and lemon-tree gardens.</p>
+      <div class="price">$3,366.94 <span>total, 4 nights</span></div>
+      <p>5-star, 4–6 min walk to Piazza Tasso. Rooftop pool and lemon-tree gardens. Classic Room with breakfast, for 2 adults and 1 teen.</p>
     </div>
     <div class="hotel-card lead">
       <span class="pick-badge">Florence · Jun 6–9</span>
       <h4><a href="https://www.ortodeimedici.it/" target="_blank" class="lnk">Hotel Orto de' Medici</a></h4>
       <div class="price">$1,561.81 <span>total, 3 nights</span></div>
-      <p>Quiet but central, 6 min to the Duomo. A comfortable fit for families of 3–4.</p>
+      <p>Quiet but central, 6 min to the Duomo. Deluxe Triple Room with garden view (1 queen bed and 1 large twin bed), with buffet breakfast.</p>
     </div>
     <div class="hotel-card lead">
       <span class="pick-badge">Rome · Jun 9–11</span>
       <h4><a href="https://www.hotelmellini.com/" target="_blank" class="lnk">Hotel Dei Mellini</a></h4>
       <div class="price">$917.22 <span>total, 2 nights</span></div>
-      <p>Prati district, near the Vatican and a short walk to the Lepanto Metro stop. Quieter and more local than the Termini area.</p>
+      <p>Prati district, near the Vatican and a short walk to the Lepanto Metro stop. Superior Triple Room with breakfast. Quieter and more local than the Termini area.</p>
     </div>
+  </div>
+  <div class="note-box">
+    <strong>Hotel payment is due February 1, 2027.</strong> Your three rooms are reserved with breakfast included, and I will send the payment details before then.
   </div>
 
   <h2 class="section">Getting Between Cities</h2>
@@ -403,8 +415,11 @@
     <div class="price est">~$305–345 total</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Option B: <a href="https://travelagents.viator.com/tours/Sorrento/Private-Transfer-from-Sorrento-to-Naples-or-Vice-versa/d947-456308P1" target="_blank" class="lnk">Private car to Naples Centrale</a>, then high-speed train</span><span class="note">Skip the Circumvesuviana. Hotel door to the Naples high-speed station (~1 hr 15 min), then the same train to Florence. Easiest with luggage and the best protection against delays. Transfer is $210.27 for your group (same size as your arrival transfer, without the Pompeii stop); the train fare is added on top.</span></div>
+    <div><span class="name">Option B: <a href="https://travelagents.viator.com/tours/Sorrento/Private-Transfer-from-Sorrento-to-Naples-or-Vice-versa/d947-456308P1" target="_blank" class="lnk">Private car to Naples Centrale</a>, then high-speed train</span><span class="note">Skip the Circumvesuviana. Hotel door to the Naples high-speed station (~1 hr 15 min), then the same train to Florence. Easiest with luggage and the best protection against delays. Transfer is $210.27 for your group (same size as your arrival transfer, without the Pompeii stop); the train fare is added on top. <strong>This total is an estimate.</strong> Prices can change until booked, and the total will depend on whether 3 or 4 people are in the car and on the train.</span></div>
     <div class="price est">~$498–534 total</div>
+  </div>
+  <div class="note-box">
+    <strong>Suggested train for June 6:</strong> aim for a high-speed train leaving Naples Centrale around <strong>10:30am</strong>, arriving in Florence around 1:30pm. For Option B, have the car pick you up at the hotel at about <strong>8:30am</strong>. For Option A, be at the Sorrento station by about <strong>8:45am</strong>. That leaves a comfortable cushion for traffic or a late train, and you reach Florence in time for a relaxed afternoon.
   </div>
 
   <p style="font-size:13px; font-weight:600; margin:16px 0 6px;">Train fare, Naples → Florence (per person)</p>
@@ -427,7 +442,7 @@
 
   <h3 class="subsection">June 9: Florence → Rome</h3>
   <div class="activity-row">
-    <div><span class="name">High-speed train, Santa Maria Novella → Roma Termini</span><span class="note">About 1.5 hours. Taxi from the hotel to the station, then in Rome take a taxi from Termini to the hotel (~15 min) or Metro Line A to Lepanto (about 6 stops, then a short walk).</span></div>
+    <div><span class="name">High-speed train, Santa Maria Novella → Roma Termini</span><span class="note"><strong>Suggested time:</strong> about <strong>11:30am</strong> if you do the early dome climb, or about <strong>10:00am</strong> if you skip it. Either way you reach Rome around midday to early afternoon, in time for lunch and a late-afternoon Colosseum. About 1.5 hours. Taxi from the hotel to the station, then in Rome take a taxi from Termini to the hotel (~15 min) or Metro Line A to Lepanto (about 6 stops, then a short walk).</span></div>
     <div class="price est">$192–255 for 3</div>
   </div>
   <table class="days">
@@ -460,8 +475,8 @@
 
   <h3 class="subsection">Sorrento Portion: Ready for Your Review</h3>
   <div class="activity-row">
-    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Private-Transfer-from-Sorrento-to-Naples-or-Vice-versa/d947-456308P1" target="_blank" class="lnk">Private Transfer, Naples to Sorrento (with Pompeii stop)</a></span><span class="note">June 2. Quoted for 4 passengers. We are waiting to hear back on the cost of adding a guided tour of Pompeii.</span></div>
-    <div class="price">$362.84</div>
+    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Private-Transfer-from-Sorrento-to-Naples-or-Vice-versa/d947-456308P1" target="_blank" class="lnk">Private Transfer, Naples to Sorrento (with Pompeii stop)</a></span><span class="note">June 2. Quoted for 4 passengers. The price does <strong>not</strong> include Pompeii entrance tickets, which are booked separately. You have chosen to visit without a guide, so we only need to add the tickets (pricing coming). Suggested pickup is about 8:15am, which allows time for bags and passport control after a 7:05am landing.</span></div>
+    <div class="price">$384.92</div>
   </div>
   <div class="activity-row">
     <div><span class="name">Capri</span><span class="note">June 3. Booked by you using your points.</span></div>
@@ -472,16 +487,31 @@
     <div class="price est">~$130–195</div>
   </div>
   <div class="activity-row">
-    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Path-of-the-Gods-Day-Guided-Tour-with-transfer-from-Sorrento/d947-240324P1" target="_blank" class="lnk">Path of the Gods, Guided Tour with Transfer from Sorrento</a></span><span class="note">June 5. Guided hike with round-trip transfer; free afternoon in Sorrento afterward.</span></div>
-    <div class="price">$250.46</div>
+    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Path-of-the-Gods-Day-Guided-Tour-with-transfer-from-Sorrento/d947-240324P1" target="_blank" class="lnk">Path of the Gods, Guided Tour with Transfer from Sorrento</a></span><span class="note">June 5. Guided hike with round-trip transfer for 3. The only departure is <strong>8:00am</strong>, so plan an early breakfast. Free afternoon in Sorrento afterward.</span></div>
+    <div class="price">$259.17</div>
   </div>
   <div class="activity-row">
-    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Sorrento-Farm-and-Food-Tour/d947-16261P3" target="_blank" class="lnk">Option for June 5: La Masseria Farm, Sorrento Farm and Food Experience</a></span><span class="note">Olive oil, limoncello and wine tasting at a working farm. A relaxed alternative (or a second activity) if the hike is not for everyone. Not included in the totals below.</span></div>
-    <div class="price est">$276.92</div>
+    <div><span class="name"><a href="https://travelagents.viator.com/tours/Sorrento/Sorrento-Farm-and-Food-Tour/d947-16261P3" target="_blank" class="lnk">Option for June 2 or June 5: Sorrento Farm and Food Experience</a></span><span class="note">Olive oil, limoncello and wine tasting at a working farm, with transfer to and from included, for 3. The time available is <strong>3:30pm</strong>. It works on the same day as the hike because the hike should finish by early afternoon, but that makes June 5 a full day. You can choose the day, or skip it: <strong>June 2</strong> (an easy first-afternoon tasting, best if you keep the Pompeii stop short or skip it) or <strong>June 5</strong> (in place of the free afternoon).</span></div>
+    <div class="price est">$293.81</div>
+  </div>
+
+  <h3 class="subsection">Capri (June 3): Ideas for Your Day</h3>
+  <p style="font-size:12.5px; color:var(--ink-soft); margin-top:-6px; margin-bottom:12px;">You are booking Capri yourselves with your points. Here is how to fill the day, whichever way you book it.</p>
+  <div class="activity-row">
+    <div><span class="name">Blue Grotto small-group boat day from Sorrento</span><span class="note">The boat tour you found with your points. <strong>Transportation:</strong> the boat itself takes you from Sorrento to Capri and back (listed as 7 to 8 hours, returning around 3:15pm), so you do not need a separate ferry ticket. The listing does not cover getting from your hotel to the boat. Your voucher will show the exact meeting spot at the Sorrento port, which is down the hill from town, so plan a short taxi or a downhill walk. The Blue Grotto portion depends on weather and tide, and the itinerary can change with sea conditions. If you book a different Capri option, the ferry-from-Sorrento ideas below show how to get there.</span></div>
+    <div class="price">1,163 points</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Optional: Winery Lunch &amp; Tasting Near Pompeii</span><span class="note">June 2 add-on. Cantina del Vesuvio, 5 Lacryma Christi wines with a local lunch. Not included in the totals below.</span></div>
-    <div class="price est">~€63 per person</div>
+    <div><span class="name">Do it yourself: ferry, chairlift and gardens</span><span class="note">Ferry from Sorrento, bus up to Anacapri, then the Monte Solaro chairlift (about 12 minutes each way, roughly €12–14 round trip) for the best view on the island. Villa San Michele and its gardens are nearby (about €10–12). In the afternoon, head to Capri town for the Gardens of Augustus, Via Krupp and a cappuccino in the Piazzetta.</span></div>
+    <div class="price est">Pay as you go</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">A slower, beachier day</span><span class="note">Marina Piccola is Capri's best swimming spot. Add the Punta Carena lighthouse near Anacapri for a quiet sunset, or Villa Jovis (the emperor Tiberius's clifftop villa) for a bit of history.</span></div>
+    <div class="price est">Flexible</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">If the sea is rough</span><span class="note">Boats to Capri and the Blue Grotto are the first things cancelled. Good land-based backups: swap Capri with June 5, visit Herculaneum (an easy Circumvesuviana ride from Sorrento and smaller than Pompeii), or book a limoncello tasting or cooking class in Sorrento.</span></div>
+    <div class="price est">Flexible</div>
   </div>
 
   <h3 class="subsection">Your Ferry Day (June 4): Prices &amp; Backup Options</h3>
@@ -514,39 +544,164 @@
     <strong>Weather backup:</strong> ferries are the first thing cancelled in rough seas. If that happens, switch to the bus, a private driver, or swap days with June 5 if the forecast looks better then.
   </div>
 
-  <div class="note-box">
-    <strong>Prefer a guided day?</strong> If you would feel better with a tour on the Amalfi Coast, or want to look at other activities around Sorrento, you can browse options on <a href="https://www.viator.com/?pid=P00003990&amp;uid=U00821308&amp;mcid=58086&amp;currency=USD" target="_blank" class="lnk">Viator</a> and send me anything that catches your eye. I can check it against your schedule and budget.
+  <h3 class="subsection">Amalfi Coast &amp; Positano on Your Own: Ideas</h3>
+  <div class="activity-row">
+    <div><span class="name">Positano</span><span class="note">Wander the stepped lanes and boutiques, see the dome of Santa Maria Assunta, and spend time on Spiaggia Grande. For a quieter beach, take the 5 to 10 minute cliffside walk to Fornillo, which is calmer and has good places for lunch.</span></div>
+    <div class="price est">Free</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Amalfi town</span><span class="note">Climb the steps of the striped Cathedral of Sant'Andrea, then stroll to the Paper Museum (Museo della Carta), set in a 13th-century paper mill. Look for the Amalfi Lemon Experience, a family lemon grove, and for a fresh lemon granita along the main street.</span></div>
+    <div class="price est">Small entry fees</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Suggested rhythm</span><span class="note">Take an earlier boat to Positano for the morning (beach, lunch), then continue to Amalfi in the afternoon, and head back before the early evening boats. Skip Ravello on this day unless you want a longer, slower outing by bus from Amalfi.</span></div>
+    <div class="price est">Flexible</div>
   </div>
 
-  <h3 class="subsection">Florence &amp; Rome (still being finalized)</h3>
-  <p style="font-size:12.5px; color:var(--ink-soft); margin-top:-6px; margin-bottom:12px;">Sample options used to gauge cost. Operators and details will be narrowed down together.</p>
+  <h3 class="subsection">Prefer Someone Else to Handle It? Tour and Transfer Options</h3>
   <div class="activity-row">
-    <div><span class="name">Montecatini Terme Day Trip</span><span class="note">June 7, thermal baths and funicular. Pricing to come.</span></div>
+    <div><span class="name">Small-group or private boat tour of the Amalfi Coast from Sorrento</span><span class="note">Sail the coast with swim stops, see Positano and Amalfi from the water, and let the crew handle timing. Options range from shared boats to a private skipper.</span></div>
+    <div class="price est">Pricing to come</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Guided Amalfi Coast day tour by minivan from Sorrento</span><span class="note">A guide, driver and set stops in Positano, Amalfi and sometimes Ravello, without worrying about ferries or buses.</span></div>
+    <div class="price est">Pricing to come</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Private driver for the coast</span><span class="note">A driver can take you along the coast with stops wherever you like. Pricing to come.</span></div>
+    <div class="price est">Pricing to come</div>
+  </div>
+
+  <h2 class="section">Florence &amp; Rome: Your Curated Days</h2>
+  <p style="font-size:13px; color:var(--ink-soft); margin-top:-6px; margin-bottom:16px;">You asked for Tuscany, Florence and Rome, something to do every day, and a pace that never feels like a race. This is a first draft built around that. Tell me what to keep, swap, or drop.</p>
+
+  <h3 class="subsection">Florence: June 6–9</h3>
+  <table class="days">
+    <tr><th>Day</th><th>Plan</th></tr>
+    <tr><td class="date">Sun, Jun 6</td><td>Arrive early afternoon. Settle in, then walk to the Duomo square, Piazza della Signoria and Ponte Vecchio with gelato in hand. Dinner suggestions are below, and since it is a Sunday we will reserve ahead. Sunset at Piazzale Michelangelo is optional if everyone has the energy.</td></tr>
+    <tr><td class="date">Mon, Jun 7</td><td><strong>Tuscany day trip.</strong> Uffizi and the Accademia are closed Mondays, so this is the day to leave town. Two ways to do it:<br><strong>Option A, the classic (guided):</strong> small-group day to Siena, San Gimignano and a Chianti winery lunch. Listings run roughly $90–$220 per person depending on group size and what is included. This is the best fit for your "Tuscany" wish. Browse and book on <a href="https://www.viator.com/?pid=P00003990&amp;uid=U00821308&amp;mcid=58086&amp;currency=USD" target="_blank" class="lnk">Viator</a>.<br><strong>Option B, the relaxed one (on your own):</strong> Montecatini Terme, with thermal baths and the funicular up to Montecatini Alto. It is an easy regional train from Florence, so no tour is needed. Details below.</td></tr>
+    <tr><td class="date">Tue, Jun 8</td><td>Early <strong>Accademia</strong> to see David before the crowds build. Lunch at Mercato Centrale or the more local Mercato di Sant'Ambrogio. <strong>Uffizi</strong> in the afternoon. Both are available with a guide or with timed tickets you buy yourselves (see below). Then the evening is yours: the Oltrarno artisan streets, dinner, and sunset at Piazzale Michelangelo.</td></tr>
+    <tr><td class="date">Wed, Jun 9</td><td>Optional: first-slot <strong>Brunelleschi's Dome climb</strong> (463 steps, timed ticket, opens 8:15am) before an ~11:30am train to Rome. Skip it if the group would rather sleep in.</td></tr>
+  </table>
+
+  <h3 class="subsection">Rome: June 9–11</h3>
+  <table class="days">
+    <tr><th>Day</th><th>Plan</th></tr>
+    <tr><td class="date">Wed, Jun 9</td><td>Arrive around midday and drop bags at Dei Mellini. Lunch in Prati. Late-afternoon guided <strong>Colosseum, Palatine Hill &amp; Roman Forum</strong>, when it is cooler and the day crowds thin out. Evening aperitivo and dinner in Trastevere (suggestions below).</td></tr>
+    <tr><td class="date">Thu, Jun 10</td><td>Early <strong>Vatican Museums &amp; Sistine Chapel</strong> with a guide, then St. Peter's Basilica. Your hotel is in Prati, so the Vatican is a short walk. Lunch, a rest, then the <strong>LivTours private golf cart tour</strong> (about 3 hours) covering the Trevi Fountain, Piazza Navona, the Pantheon and the view from Janiculum Hill, without walking miles on tired feet. A farewell dinner in Prati or near the Pantheon finishes the trip (suggestions below). <em>Optional swap:</em> a timed, guided <strong>Galleria Borghese</strong> visit instead of the golf cart tour.</td></tr>
+    <tr><td class="date">Fri, Jun 11</td><td>Private transfer to FCO. Depart the hotel about 8:15am.</td></tr>
+  </table>
+  <div class="note-box">
+    <strong>Why the Colosseum and the Vatican are on separate days:</strong> many travel writers advise against doing both on the same day, and splitting them gives you two comfortable half days instead of one exhausting one.
+  </div>
+
+  <h3 class="subsection">Option B: Montecatini Terme on Your Own</h3>
+  <div class="activity-row">
+    <div><span class="name">Getting there</span><span class="note">Regional train from Florence Santa Maria Novella, about 45 to 60 minutes, roughly €6–8 each way with frequent departures. Montecatini has two stations: Montecatini Terme-Monsummano is the main one, and Montecatini Centro is a smaller stop closer to the town center. Regional fares are fixed, so there is no rush to book ahead.</span></div>
+    <div class="price est">~€6–8 each way</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Funicular to Montecatini Alto</span><span class="note">The historic red funicular climbs to the medieval hilltop village (based on the 2026 season it runs about every 30 minutes, with round trips around €7.50 for adults). You can also walk up through olive groves in about 45 to 75 minutes.</span></div>
+    <div class="price est">~€7.50 round trip</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">The thermal park and baths</span><span class="note">Stroll the Belle Époque spa buildings around the Tettuccio Terme, and choose a spa session or a simple park walk. We will confirm current spa prices and whether to reserve once you decide on this option.</span></div>
     <div class="price est">TBD</div>
   </div>
+
+  <h3 class="subsection">Where to Eat</h3>
+  <p style="font-size:12.5px; color:var(--ink-soft); margin-top:-6px; margin-bottom:12px;">Small restaurants fill up and many keep early or irregular hours, so we will help you reserve. Please confirm hours before you go.</p>
   <div class="activity-row">
-    <div><span class="name">Uffizi Gallery, Guided</span><span class="note">June 8</span></div>
-    <div class="price est">~$194.60</div>
+    <div><span class="name">Florence, Sunday June 6 (arrival night)</span><span class="note"><strong>Taverna del Bronzino</strong> in the San Marco neighborhood near your hotel, a sit-down dinner with white tablecloths. <strong>Berberè</strong>, a casual pizzeria with a relaxed, teen-friendly feel. <strong>Trattoria La Casalinga</strong>, traditional home cooking near Santo Spirito. <strong>Mercato Centrale</strong> food hall, an easy low-effort option if everyone is tired. Finish with gelato at Perché No! or Gelateria Carabe. Check Sunday hours first, since some Florence spots close that night.</span></div>
+    <div class="price est">Reserve ahead</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Accademia Gallery, Guided</span><span class="note">June 8</span></div>
+    <div><span class="name">Rome, Wednesday June 9 (Trastevere)</span><span class="note"><strong>Da Enzo al 29</strong>, a classic trattoria that does not take reservations, so arrive early. <strong>Ivo a Trastevere</strong> for pizza. Aperitivo first at <strong>Freni e Frizioni</strong>.</span></div>
+    <div class="price est">Arrive early</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Rome, Thursday June 10 (farewell dinner)</span><span class="note"><strong>Hostaria Da Cesare</strong> in Prati, near your hotel (reservations essential). Casual alternatives: <strong>O'Milionario</strong> for Neapolitan pizza near the Vatican Museums, or <strong>Armando al Pantheon</strong> if you would rather dine near the Pantheon (book well ahead).</span></div>
+    <div class="price est">Reserve ahead</div>
+  </div>
+
+  <h3 class="subsection">Buying Tickets Yourselves</h3>
+  <div class="note-box">
+    If you prefer to skip a guide and buy timed tickets directly, here are the ticket links.
+    <ul>
+      <li><strong>Colosseum, Forum and Palatine:</strong> <a href="https://ticketing.colosseo.it/en" target="_blank" class="lnk">official ticket site</a>. Sales open 30 days before the visit, so set a reminder for early May.</li>
+      <li><strong>Vatican Museums:</strong> <a href="https://www.museivaticanitickets.com/en" target="_blank" class="lnk">Vatican Museums tickets</a>. Popular times sell out quickly, so book as soon as dates open.</li>
+      <li><strong>Borghese Gallery:</strong> <a href="https://galleriaborghese.cultura.gov.it/" target="_blank" class="lnk">official Galleria Borghese site</a>. Timed entry, so book early.</li>
+      <li><strong>Uffizi Gallery:</strong> <a href="https://www.uffizi.it/en/tickets" target="_blank" class="lnk">official tickets</a>. Reservations are not compulsory but are highly recommended. The Uffizi is closed Mondays.</li>
+      <li><strong>Accademia Gallery (David):</strong> <a href="https://www.galleriaaccademiafirenze.it/en/tickets/" target="_blank" class="lnk">official tickets</a>. Also closed Mondays.</li>
+      <li><strong>Duomo and dome climb:</strong> official Duomo ticket shop (Opera di Santa Maria del Fiore). The Brunelleschi Pass is €30, and the dome needs a timed reservation.</li>
+    </ul>
+  </div>
+
+  <h3 class="subsection">Priced So Far</h3>
+  <div class="activity-row">
+    <div><span class="name">Accademia Gallery, Guided</span><span class="note">June 8. Guided options and links to come, or buy timed tickets yourselves.</span></div>
     <div class="price est">~$165.07</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Duomo Climb</span><span class="note">June 8, timed tickets. Pricing to come.</span></div>
-    <div class="price est">TBD</div>
+    <div><span class="name">Uffizi Gallery, Guided</span><span class="note">June 8. Guided options and links to come, or buy timed tickets yourselves.</span></div>
+    <div class="price est">~$194.60</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Colosseum, Palatine Hill &amp; Roman Forum, Guided</span><span class="note">June 10</span></div>
+    <div><span class="name">Brunelleschi Pass, Dome Climb (optional)</span><span class="note">June 9. Official ticket, timed entry. Also covers the Baptistery, Bell Tower and museum for 3 days.</span></div>
+    <div class="price est">€30 each</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Colosseum, Palatine Hill &amp; Roman Forum, Guided</span><span class="note">June 9, late afternoon</span></div>
     <div class="price est">~$303.09</div>
   </div>
   <div class="activity-row">
-    <div><span class="name">Vatican Museums &amp; Sistine Chapel, Skip-the-Line</span><span class="note">June 10</span></div>
+    <div><span class="name">Vatican Museums &amp; Sistine Chapel</span><span class="note">June 10, early entry</span></div>
     <div class="price est">~$220.54</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name"><a href="https://livtours.com/tours/private-rome-golf-cart-tour" target="_blank" class="lnk">Private Rome Golf Cart Tour with LivTours</a></span><span class="note">June 10. About 3 hours, private expert guide, starts at Piazza della Repubblica. An evening version with Rome's monuments lit up is also available. Pricing to come.</span></div>
+    <div class="price est">TBD</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Tuscany day trip (Option A or B)</span><span class="note">June 7. Pricing to come.</span></div>
+    <div class="price est">TBD</div>
+  </div>
+
+  <h3 class="subsection">Rome Options You Can Book With Points</h3>
+  <p style="font-size:12.5px; color:var(--ink-soft); margin-top:-6px; margin-bottom:12px;">Two Rome experiences are listed in the same points portal you are using for Capri. Availability and group size depend on your travel dates, so we will confirm before you book.</p>
+  <div class="activity-row">
+    <div><span class="name">Colosseum &amp; Ancient Rome with Arena Floor option (semi-private, max 6)</span><span class="note">A local guide takes you through the Roman Forum, Palatine Hill and the Colosseum, including the arena floor through the Gladiator entrance. About 3 hours. This could replace the guided Colosseum tour on June 9, so check that date and time in the portal.</span></div>
+    <div class="price est">From 1,455 points</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Rome 3-in-1 Cooking Class: Fettuccine, Ravioli &amp; Tiramisu</span><span class="note">About 3 hours, hands-on with professional chefs in a restaurant in central Rome, and you eat what you make. It could stand in for the farewell dinner on June 10, so check evening availability.</span></div>
+    <div class="price est">From 432 points</div>
+  </div>
+
+  <h3 class="subsection">Optional Extras, With a Local's Eye</h3>
+  <p style="font-size:12.5px; color:var(--ink-soft); margin-top:-6px; margin-bottom:12px;">Ideas for a free evening, inspired by the Florence recommendations of Kacie Rose Travel.</p>
+  <div class="activity-row">
+    <div><span class="name"><a href="baker-local-picks.html" class="lnk">Local Picks: eating and wandering like a local</a></span><span class="note">Markets, sandwiches, gelato, street food, a sunset walk and a guided street food tour in Florence, plus an aperitivo stop in Trastevere. Prices from a 2022 source, so treat them as rough.</span></div>
+    <div class="price est">Mostly free</div>
+  </div>
+  <div class="activity-row">
+    <div><span class="name">Galleria Borghese, guided (optional swap)</span><span class="note">If art and gardens appeal more than the golf cart tour, this small museum has some of Rome's best sculpture. Kim's guide recommendation is Fee with Citywalkers. Timed entry sells out well ahead, so we would book as soon as you decide. Pricing to come.</span></div>
+    <div class="price est">TBD</div>
+  </div>
+
+  <h3 class="subsection">A Few Questions for You</h3>
+  <div class="note-box">
+    <ul>
+      <li>Tuscany day: hill towns and a winery lunch (Option A), or Montecatini (Option B)?</li>
+      <li>Is a late-afternoon Colosseum on arrival day fine, or would you rather keep June 9 completely free?</li>
+      <li>Would you like the Duomo dome climb, 463 steps, as an optional morning on June 9?</li>
+      <li>Any interest in a food tour or cooking class in Florence for your daughter?</li>
+      <li>Do you plan to use points for any tours in Florence or Rome, or would you like me to suggest guided options for the Accademia, Uffizi and Rome?</li>
+    </ul>
   </div>
 
   <div class="note-box">
-    <strong>A few notes:</strong> prices marked with a tilde are estimates and will be confirmed closer to booking, and tour prices can change until booked. If the adult kids join partway through the trip, their rooms and activities are not reflected here.
+    <strong>A few notes:</strong> prices marked with a tilde are estimates and will be confirmed closer to booking, and tour prices can change until booked.
   </div>
 
   <footer>
